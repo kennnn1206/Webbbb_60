@@ -296,43 +296,7 @@ p {
     background-color: #ffbd22;
     height: 4px;
     border-radius: 2px;
-    width: 70%;
-}
-.skill-java{
-    width:100%;
-    height: 4px;
-    background-color: #dfdfdf;
-    border-radius: 2px;
-}
-.it-java{
-    background-color: #ffbd22;
-    height: 4px;
-    border-radius: 2px;
-    width: 30%;
-}
-.skill-html{
-    width:100%;
-    height: 4px;
-    background-color: #dfdfdf;
-    border-radius: 2px;
-}
-.it-html{
-    background-color: #ffbd22;
-    height: 4px;
-    border-radius: 2px;
-    width: 40%;
-}
-.skill-c{
-    width:100%;
-    height: 4px;
-    background-color: #dfdfdf;
-    border-radius: 2px;
-}
-.it-c{
-    background-color: #ffbd22;
-    height: 4px;
-    border-radius: 2px;
-    width: 50%;
+    width: 80%;
 }
 .skill-title{
     margin: 0;
